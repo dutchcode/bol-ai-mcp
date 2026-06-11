@@ -1,0 +1,21 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
+  "name": "io.github.dutchcode/bol-ai",
+  "description": "Extract structured data from Bill of Lading documents (PDF/scan/photo): B/L number, parties, ports, per-container details, incoterms. EU data residency.",
+  "websiteUrl": "https://bol.ai",
+  "version": "1.0.0",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://bol.ai/api/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer <Bol.ai API key> — create one in the app (Professional plan)",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}
