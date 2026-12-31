@@ -12,7 +12,7 @@ the EU.
 
 ## Quick start
 
-1. Create a [Bol.ai](https://bol.ai) account — **new accounts include 5 free documents** — and an API key (*API keys* section in the app).
+1. Create a [Bol.ai](https://bol.ai) account — **new accounts include 10 free documents** — and an API key (*API keys* section in the app).
 2. Add the server to your MCP client:
 
 ### Claude Code
